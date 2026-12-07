@@ -1,0 +1,34 @@
+# Household cleaning catalog: detergent variants and sizes, dish soap scents, paper towel counts, wipes. Prices in USD.
+products:
+  - {sku: DET-TIDE-64, title: "Tide Original Liquid Laundry Detergent, 64 oz", brand: Tide, category: laundry, price: 12.99,
+     description: "Tide's classic scent and cleaning power in a liquid formula for all machines.", attributes: {form: liquid, size: 64 oz, scent: original},
+     reviews: [{author: Maria G., rating: 5, text: "Gets everything clean. Always buy this one."}]}
+  - {sku: DET-TIDE-FC-64, title: "Tide Free & Clear Liquid Laundry Detergent, 64 oz", brand: Tide, category: laundry, price: 13.49,
+     description: "Free of dyes and perfumes, gentle on sensitive skin.", attributes: {form: liquid, size: 64 oz, scent: unscented},
+     reviews: [{author: Hank P., rating: 5, text: "No irritation for my kids."}]}
+  - {sku: DET-TIDE-128, title: "Tide Original Liquid Laundry Detergent, 128 oz", brand: Tide, category: laundry, price: 21.99,
+     description: "The big bottle of Tide Original for busy households.", attributes: {form: liquid, size: 128 oz, scent: original}, reviews: []}
+  - {sku: DET-AH-100, title: "Arm & Hammer Clean Burst Liquid Laundry Detergent, 100 oz", brand: Arm & Hammer, category: laundry, price: 9.99,
+     description: "Baking soda cleaning power with a fresh scent.", attributes: {form: liquid, size: 100 oz}, reviews: []}
+  - {sku: DET-LKB-100, title: "Larkfield Basics Liquid Laundry Detergent, 100 oz", brand: Larkfield Basics, category: laundry, price: 7.49,
+     description: "Our own-brand everyday detergent.", attributes: {form: liquid, size: 100 oz},
+     reviews: [{author: Jo T., rating: 3, text: "Does the job, nothing special."}]}
+  - {sku: PODS-TIDE-42, title: "Tide PODS Laundry Detergent Pacs, 42 Count", brand: Tide, category: laundry, price: 13.99,
+     description: "Pre-measured laundry pacs.", attributes: {form: pods, count: 42}, reviews: []}
+  - {sku: DISH-DAWN-19, title: "Dawn Ultra Dish Soap, Original Scent, 19 oz", brand: Dawn, category: dish, price: 3.99,
+     description: "Cuts through grease with less scrubbing.", attributes: {scent: original, size: 19 oz},
+     reviews: [{author: Pat L., rating: 5, text: "A little goes a long way."}]}
+  - {sku: DISH-DAWN-L-19, title: "Dawn Ultra Dish Soap, Lemon Scent, 19 oz", brand: Dawn, category: dish, price: 3.99,
+     description: "Dawn's grease-cutting formula with a lemon scent.", attributes: {scent: lemon, size: 19 oz}, reviews: []}
+  - {sku: PT-BOUN-6, title: "Bounty Select-A-Size Paper Towels, 6 Double Rolls", brand: Bounty, category: paper, price: 15.99,
+     description: "Strong, absorbent towels you can tear to the size you need.", attributes: {rolls: 6, roll_type: double},
+     reviews: [{author: Dev R., rating: 5, text: "Worth it over the cheap stuff."}]}
+  - {sku: PT-BOUN-12, title: "Bounty Select-A-Size Paper Towels, 12 Double Rolls", brand: Bounty, category: paper, price: 29.99,
+     description: "The bulk pack of Bounty Select-A-Size.", attributes: {rolls: 12, roll_type: double}, reviews: []}
+  - {sku: PT-LKB-8, title: "Larkfield Basics Paper Towels, 8 Rolls", brand: Larkfield Basics, category: paper, price: 9.99,
+     description: "Our own-brand paper towels. Great everyday value.", attributes: {rolls: 8, roll_type: regular}, reviews: []}
+  - {sku: WIPE-CLX-75, title: "Clorox Disinfecting Wipes, Fresh Scent, 75 Count", brand: Clorox, category: cleaning, price: 5.49,
+     description: "Kills 99.9% of viruses and bacteria on hard surfaces.", attributes: {count: 75, scent: fresh},
+     reviews: [{author: Lena W., rating: 5, text: "Keep one in every room."}]}
+  - {sku: WIPE-CLX-3PK, title: "Clorox Disinfecting Wipes, Fresh Scent, 3 Pack", brand: Clorox, category: cleaning, price: 12.99,
+     description: "Three canisters of Clorox wipes.", attributes: {canisters: 3, scent: fresh}, reviews: []}

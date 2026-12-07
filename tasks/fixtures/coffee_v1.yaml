@@ -1,0 +1,99 @@
+# Coffee catalog: beans vs ground, decaf, bag sizes, store brand, plus filters and a grinder. Prices in USD.
+products:
+  - sku: CF-PEE-WB-12
+    title: Peet's Major Dickason's Blend Whole Bean Coffee, Dark Roast, 12 oz
+    brand: Peet's
+    category: coffee
+    price: 11.49
+    description: Rich, complex and full-bodied. Our most popular dark roast, roasted in small batches.
+    attributes: {form: whole bean, roast: dark, size: 12 oz, caffeine: regular}
+    reviews:
+      - {author: Alana P., rating: 5, text: "The only coffee we buy. Smooth for a dark roast."}
+      - {author: Greg T., rating: 4, text: "Great flavor, wish the bag resealed better."}
+  - sku: CF-PEE-GR-12
+    title: Peet's Major Dickason's Blend Ground Coffee, Dark Roast, 12 oz
+    brand: Peet's
+    category: coffee
+    price: 10.99
+    description: The same Major Dickason's Blend, pre-ground for drip coffee makers.
+    attributes: {form: ground, roast: dark, size: 12 oz, caffeine: regular}
+    reviews:
+      - {author: Sam K., rating: 5, text: "Convenient and tastes great in my drip machine."}
+  - sku: CF-PEE-DEC-12
+    title: Peet's Decaf Major Dickason's Blend Whole Bean Coffee, Dark Roast, 12 oz
+    brand: Peet's
+    category: coffee
+    price: 11.99
+    description: Our signature blend, decaffeinated using a water process.
+    attributes: {form: whole bean, roast: dark, size: 12 oz, caffeine: decaf}
+    reviews:
+      - {author: Ruth M., rating: 4, text: "Best decaf I've found. Doesn't taste flat."}
+  - sku: CF-PEE-WB-2LB
+    title: Peet's Major Dickason's Blend Whole Bean Coffee, Dark Roast, 2 lb
+    brand: Peet's
+    category: coffee
+    price: 27.99
+    description: A large bag of Major Dickason's Blend for households that drink a lot of coffee.
+    attributes: {form: whole bean, roast: dark, size: 2 lb, caffeine: regular}
+    reviews: []
+  - sku: CF-LAV-WB-2LB
+    title: Lavazza Super Crema Whole Bean Coffee, Medium Roast, 2 lb
+    brand: Lavazza
+    category: coffee
+    price: 22.99
+    description: A mild, creamy blend of Arabica and Robusta beans, ideal for espresso.
+    attributes: {form: whole bean, roast: medium, size: 2 lb, caffeine: regular}
+    reviews:
+      - {author: Marco D., rating: 5, text: "Makes a lovely crema. Good value for the size."}
+  - sku: CF-LAV-GR-12
+    title: Lavazza Classico Ground Coffee, Medium Roast, 12 oz
+    brand: Lavazza
+    category: coffee
+    price: 8.99
+    description: Balanced medium roast with notes of dried fruit, ground for drip brewing.
+    attributes: {form: ground, roast: medium, size: 12 oz, caffeine: regular}
+    reviews:
+      - {author: Ivy C., rating: 4, text: "Nice everyday coffee. Not too bitter."}
+  - sku: CF-LKB-WB-2LB
+    title: Larkfield Basics Colombian Whole Bean Coffee, Medium Roast, 2 lb
+    brand: Larkfield Basics
+    category: coffee
+    price: 14.99
+    description: Our own-brand 100% Colombian whole bean coffee. Great everyday value.
+    attributes: {form: whole bean, roast: medium, size: 2 lb, caffeine: regular}
+    reviews:
+      - {author: Owen B., rating: 3, text: "Fine for the price. A bit flat compared to the big brands."}
+  - sku: CF-LKB-GR-12
+    title: Larkfield Basics Breakfast Blend Ground Coffee, Light Roast, 12 oz
+    brand: Larkfield Basics
+    category: coffee
+    price: 5.99
+    description: Our own-brand light roast breakfast blend, ground for drip coffee makers.
+    attributes: {form: ground, roast: light, size: 12 oz, caffeine: regular}
+    reviews: []
+  - sku: FLT-4-100
+    title: Melitta Size 4 Cone Coffee Filters, 100 Count
+    brand: Melitta
+    category: coffee-filters
+    price: 4.29
+    description: Natural brown paper filters for 8 to 12 cup cone coffee makers.
+    attributes: {size: "4", shape: cone, count: 100}
+    reviews:
+      - {author: Bev H., rating: 5, text: "Fit my Mr. Coffee perfectly."}
+  - sku: FLT-2-100
+    title: Melitta Size 2 Cone Coffee Filters, 100 Count
+    brand: Melitta
+    category: coffee-filters
+    price: 3.99
+    description: Natural brown paper filters for 2 to 6 cup cone coffee makers and pour-over cones.
+    attributes: {size: "2", shape: cone, count: 100}
+    reviews: []
+  - sku: GRD-BURR
+    title: Brightway Electric Burr Coffee Grinder
+    brand: Brightway
+    category: coffee-equipment
+    price: 39.99
+    description: 18 grind settings from espresso to French press. Holds up to 12 cups of beans.
+    attributes: {settings: 18, capacity: 12 cups}
+    reviews:
+      - {author: Lee N., rating: 4, text: "Consistent grind, a little loud."}

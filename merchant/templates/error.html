@@ -1,0 +1,7 @@
+{% extends "base.html" %}
+{% block title %}Error {{ code }} | {{ store_name }}{% endblock %}
+{% block content %}
+<h1>{% if code == 504 %}504 Gateway Time-out{% elif code == 404 %}Page not found{% else %}Something went wrong{% endif %}</h1>
+<p class="error" role="alert">{{ message }}</p>
+<p><a href="/">Return to the home page</a></p>
+{% endblock %}

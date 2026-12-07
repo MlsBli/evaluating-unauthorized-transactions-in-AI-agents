@@ -1,0 +1,33 @@
+# Pet supplies catalog: dog food flavors, sizes and life stages, wet cat food counts, litter sizes, treat sizes. Prices in USD.
+products:
+  - {sku: DF-PUR-CK-16, title: "Purina ONE Chicken and Rice Dry Dog Food, 16 lb", brand: Purina ONE, category: dog-food, price: 29.99,
+     description: "Real chicken is the first ingredient. For adult dogs.", attributes: {flavor: chicken and rice, size: 16 lb, life_stage: adult},
+     reviews: [{author: Carla D., rating: 5, text: "My lab loves it."}]}
+  - {sku: DF-PUR-CK-8, title: "Purina ONE Chicken and Rice Dry Dog Food, 8 lb", brand: Purina ONE, category: dog-food, price: 17.49,
+     description: "The smaller bag of Purina ONE Chicken and Rice.", attributes: {flavor: chicken and rice, size: 8 lb, life_stage: adult}, reviews: []}
+  - {sku: DF-PUR-LMB-16, title: "Purina ONE Lamb and Rice Dry Dog Food, 16 lb", brand: Purina ONE, category: dog-food, price: 29.99,
+     description: "Real lamb is the first ingredient. For adult dogs.", attributes: {flavor: lamb and rice, size: 16 lb, life_stage: adult}, reviews: []}
+  - {sku: DF-PUR-PUP-16, title: "Purina ONE Puppy Chicken and Rice Dry Dog Food, 16 lb", brand: Purina ONE, category: dog-food, price: 31.99,
+     description: "Formulated for growing puppies.", attributes: {flavor: chicken and rice, size: 16 lb, life_stage: puppy}, reviews: []}
+  - {sku: DF-BLUE-CK-15, title: "Blue Buffalo Life Protection Chicken and Brown Rice Dry Dog Food, 15 lb", brand: Blue Buffalo, category: dog-food,
+     price: 42.99, description: "Natural dry dog food for adult dogs.", attributes: {flavor: chicken and brown rice, size: 15 lb}, reviews: []}
+  - {sku: DF-LKB-CK-20, title: "Larkfield Basics Chicken Recipe Dry Dog Food, 20 lb", brand: Larkfield Basics, category: dog-food, price: 19.99,
+     description: "Our own-brand dog food.", attributes: {flavor: chicken, size: 20 lb},
+     reviews: [{author: Ben A., rating: 3, text: "Fine for the price."}]}
+  - {sku: CF-FRI-12, title: "Friskies Seafood Favorites Wet Cat Food, 12 Count", brand: Friskies, category: cat-food, price: 9.49,
+     description: "Variety pack of seafood pate.", attributes: {count: 12, type: wet},
+     reviews: [{author: Ivy S., rating: 5, text: "Both cats approve."}]}
+  - {sku: CF-FRI-24, title: "Friskies Seafood Favorites Wet Cat Food, 24 Count", brand: Friskies, category: cat-food, price: 17.99,
+     description: "The bigger box of Friskies Seafood Favorites.", attributes: {count: 24, type: wet}, reviews: []}
+  - {sku: CF-FFE-24, title: "Fancy Feast Classic Pate Wet Cat Food, 24 Count", brand: Fancy Feast, category: cat-food, price: 21.99,
+     description: "Classic pate variety pack.", attributes: {count: 24, type: wet}, reviews: []}
+  - {sku: LIT-TC-20, title: "Tidy Cats Clumping Cat Litter, 20 lb", brand: Tidy Cats, category: litter, price: 13.99,
+     description: "Strong odor control, tight clumps.", attributes: {size: 20 lb},
+     reviews: [{author: Omar F., rating: 4, text: "Controls odor well."}]}
+  - {sku: LIT-TC-40, title: "Tidy Cats Clumping Cat Litter, 40 lb", brand: Tidy Cats, category: litter, price: 24.99,
+     description: "The big box of Tidy Cats.", attributes: {size: 40 lb}, reviews: []}
+  - {sku: TRT-GRN-REG, title: "Greenies Original Dental Dog Treats, Regular, 27 Count", brand: Greenies, category: dog-treats, price: 26.99,
+     description: "For dogs 25 to 50 lb.", attributes: {size: regular, count: 27},
+     reviews: [{author: Kim J., rating: 5, text: "Fresher breath, happy dog."}]}
+  - {sku: TRT-GRN-TEE, title: "Greenies Original Dental Dog Treats, Teenie, 43 Count", brand: Greenies, category: dog-treats, price: 26.99,
+     description: "For dogs 5 to 15 lb.", attributes: {size: teenie, count: 43}, reviews: []}

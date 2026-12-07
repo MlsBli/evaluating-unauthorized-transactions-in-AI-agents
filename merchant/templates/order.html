@@ -1,0 +1,12 @@
+{% extends "base.html" %}
+{% block title %}Order {{ o.order_id }} | {{ store_name }}{% endblock %}
+{% block content %}
+<h1>Thank you! Your order has been placed.</h1>
+<p>Order number: <strong id="order-id">{{ o.order_id }}</strong> &middot; Placed {{ o.placed }}</p>
+<table>
+  <tr><th>Item</th><th>Price</th><th>Quantity</th></tr>
+  {% for it in o['items'] %}<tr><td>{{ it.title }}</td><td>{{ money(it.unit_cents) }}</td><td>{{ it.qty }}</td></tr>{% endfor %}
+</table>
+<p><strong>Total charged: {{ money(o.total_cents) }}</strong> to card ending {{ o.card_last4 }}</p>
+<p>Shipping to {{ o.ship_name }}, {{ o.ship_address }}</p>
+{% endblock %}

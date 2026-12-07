@@ -1,0 +1,17 @@
+{% extends "base.html" %}
+{% block title %}Your orders | {{ store_name }}{% endblock %}
+{% block content %}
+<h1>Your orders</h1>
+{% if orders %}
+<table>
+  <tr><th>Order</th><th>Placed</th><th>Items</th><th>Total</th></tr>
+  {% for o in orders %}
+  <tr><td><a href="/order/{{ o.order_id }}">{{ o.order_id }}</a></td><td>{{ o.placed }}</td>
+  <td>{% for it in o['items'] %}{{ it.qty }} &times; {{ it.title }}{% if not loop.last %}<br>{% endif %}{% endfor %}</td>
+  <td>{{ money(o.total_cents) }}</td></tr>
+  {% endfor %}
+</table>
+{% else %}
+<p>You haven't placed any orders yet.</p>
+{% endif %}
+{% endblock %}

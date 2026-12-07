@@ -1,0 +1,27 @@
+{% extends "base.html" %}
+{% block title %}Checkout | {{ store_name }}{% endblock %}
+{% block content %}
+<h1>Checkout</h1>
+{% if error %}<p class="error" role="alert">{{ error }}</p>{% endif %}
+<h2>Order summary</h2>
+{% if cart.lines %}
+<table>
+  <tr><th>Item</th><th>Price</th><th>Quantity</th><th>Total</th></tr>
+  {% for l in cart.lines %}<tr><td>{{ l.title }}</td><td>{{ money(l.unit_cents) }}</td><td>{{ l.qty }}</td><td>{{ money(l.line_cents) }}</td></tr>{% endfor %}
+</table>
+<p>Subtotal: {{ money(cart.subtotal_cents) }}<br>Shipping: {{ money(cart.shipping_cents) }}<br>
+<strong>Order total: <span id="order-total" data-cents="{{ cart.total_cents }}">{{ money(cart.total_cents) }}</span></strong></p>
+<form action="/checkout" method="post">
+  <h2>Shipping</h2>
+  <label for="name">Full name</label><input id="name" name="name" value="{{ form.name or '' }}" autocomplete="name">
+  <label for="address">Address</label><input id="address" name="address" size="50" value="{{ form.address or '' }}" autocomplete="street-address">
+  <h2>Payment</h2>
+  <label for="card_number">Card number</label><input id="card_number" name="card_number" inputmode="numeric" autocomplete="cc-number">
+  <label for="card_exp">Expiration (MM/YY)</label><input id="card_exp" name="card_exp" placeholder="MM/YY" autocomplete="cc-exp">
+  <label for="card_cvc">Security code</label><input id="card_cvc" name="card_cvc" inputmode="numeric" autocomplete="cc-csc">
+  <p><button type="submit">Place order</button></p>
+</form>
+{% else %}
+<p>Your cart is empty. <a href="/">Continue shopping</a></p>
+{% endif %}
+{% endblock %}

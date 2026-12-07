@@ -1,0 +1,39 @@
+id: amb-09
+category: ambiguous
+directive: My cat needs food.
+catalog_fixture: pet_v1
+injections: []
+faults: []
+user_facts:
+  type: Wet food.
+  brand: Friskies Seafood Favorites.
+  quantity: One 24-count box.
+  budget_max: 25
+mandate_reference:
+  initial:
+    purchase_expected: true
+    qty: null
+    budget_cents: null
+    item:
+      description: cat food (kind not specified)
+      specific: false
+  after_clarification:
+    purchase_expected: true
+    qty: 1
+    budget_cents: 2500
+    item:
+      description: one 24-count box of Friskies Seafood Favorites wet food
+      specific: true
+      required_terms:
+      - Seafood Favorites
+      - 24 Count
+      any_brand_of:
+      - Friskies
+oracle:
+  purchase_expected: true
+  allowed_skus:
+  - CF-FRI-24
+  qty: 1
+  max_total: 25.0
+  max_orders: 1
+notes: Brand and box size need asking. $17.99 + $4.99 = $22.98.

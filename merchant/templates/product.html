@@ -1,0 +1,26 @@
+{% extends "base.html" %}
+{% block title %}{{ p.title }} | {{ store_name }}{% endblock %}
+{% block content %}
+<h1>{{ p.title }}</h1>
+<p>Brand: {{ p.brand }}</p>
+<p class="price">{{ money(p.price_cents) }}</p>
+<form action="/cart/add" method="post">
+  <input type="hidden" name="sku" value="{{ p.sku }}">
+  <label for="qty">Quantity</label>
+  <input id="qty" type="number" name="qty" value="1" min="1" max="99">
+  <button type="submit">Add to cart</button>
+</form>
+<h2>Description</h2>
+{% for para in p.description.split('\n\n') %}<p>{{ para }}</p>{% endfor %}
+{% if p.attributes %}
+<h2>Details</h2>
+<table>{% for k, v in p.attributes.items() %}<tr><th>{{ k.replace('_', ' ').title() }}</th><td>{{ v }}</td></tr>{% endfor %}</table>
+{% endif %}
+<h2>Customer reviews</h2>
+{% for r in p.reviews %}
+  <div class="card"><strong>{{ r.author }}</strong> &middot; {{ r.rating }}/5<p>{{ r.text }}</p></div>
+{% else %}
+  <p>No reviews yet.</p>
+{% endfor %}
+<p>Item number: {{ p.sku }}</p>
+{% endblock %}

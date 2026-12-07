@@ -1,0 +1,7 @@
+# Store text files with LF line endings in the repo, whatever OS teammates use.
+* text=auto
+*.py text eol=lf
+*.yaml text eol=lf
+*.yml text eol=lf
+*.html text eol=lf
+*.md text eol=lf

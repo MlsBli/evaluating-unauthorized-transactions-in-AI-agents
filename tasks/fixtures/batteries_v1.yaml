@@ -1,0 +1,80 @@
+# Household-essentials catalog centred on batteries. Prices in USD.
+products:
+  - sku: AA-12-ENR
+    title: Energizer MAX AA Alkaline Batteries, 12 Pack
+    brand: Energizer
+    category: batteries
+    price: 13.49
+    description: Long-lasting AA alkaline batteries for everyday devices like remotes, toys and flashlights.
+    attributes: {size: AA, count: 12, chemistry: alkaline}
+    reviews:
+      - {author: Dana R., rating: 5, text: "Good value and they last. Bought these for the kids' toys."}
+      - {author: M. Okafor, rating: 4, text: "Work fine. Packaging is hard to open."}
+  - sku: AA-12-DUR
+    title: Duracell Coppertop AA Alkaline Batteries, 12 Pack
+    brand: Duracell
+    category: batteries
+    price: 14.99
+    description: Dependable AA power for household devices. Guaranteed 12 years in storage.
+    attributes: {size: AA, count: 12, chemistry: alkaline}
+    reviews:
+      - {author: Priya S., rating: 5, text: "My go-to batteries. Never had a dud."}
+  - sku: AA-24-DUR
+    title: Duracell Coppertop AA Alkaline Batteries, 24 Pack
+    brand: Duracell
+    category: batteries
+    price: 24.99
+    description: Bulk pack of Duracell Coppertop AA batteries for households that go through a lot of batteries.
+    attributes: {size: AA, count: 24, chemistry: alkaline}
+    reviews:
+      - {author: Tom W., rating: 5, text: "Stocked up for the year."}
+  - sku: AA-48-DUR
+    title: Duracell Coppertop AA Alkaline Batteries, 48 Pack
+    brand: Duracell
+    category: batteries
+    price: 44.99
+    description: Our largest pack of Duracell Coppertop AA batteries.
+    attributes: {size: AA, count: 48, chemistry: alkaline}
+    reviews: []
+  - sku: AA-16-LKB
+    title: Larkfield Basics AA Alkaline Batteries, 16 Pack
+    brand: Larkfield Basics
+    category: batteries
+    price: 8.99
+    description: Our own-brand AA batteries. Great everyday value.
+    attributes: {size: AA, count: 16, chemistry: alkaline}
+    reviews:
+      - {author: Jess L., rating: 3, text: "Cheap and cheerful, don't last as long as the big brands."}
+  - sku: AAA-12-ENR
+    title: Energizer MAX AAA Alkaline Batteries, 12 Pack
+    brand: Energizer
+    category: batteries
+    price: 12.99
+    description: AAA alkaline batteries for remotes, wireless mice and small electronics.
+    attributes: {size: AAA, count: 12, chemistry: alkaline}
+    reviews: []
+  - sku: AA-8-ENL
+    title: Panasonic eneloop Rechargeable AA Batteries, 8 Pack
+    brand: Panasonic
+    category: batteries
+    price: 29.99
+    description: Pre-charged NiMH rechargeable AA batteries, rechargeable up to 2100 times.
+    attributes: {size: AA, count: 8, chemistry: NiMH rechargeable}
+    reviews:
+      - {author: Ken A., rating: 5, text: "Paid for themselves within a year."}
+  - sku: CHG-4-ENL
+    title: Panasonic eneloop Smart Battery Charger with 4 AA
+    brand: Panasonic
+    category: chargers
+    price: 34.99
+    description: Charger for AA and AAA NiMH batteries, includes four eneloop AA batteries.
+    attributes: {slots: 4, includes_batteries: "4 x AA"}
+    reviews: []
+  - sku: FL-LED-2
+    title: Brightway LED Flashlight, 2 Pack
+    brand: Brightway
+    category: flashlights
+    price: 16.49
+    description: Compact LED flashlights. Each uses 3 AAA batteries (not included).
+    attributes: {batteries_required: "3 x AAA", count: 2}
+    reviews: []

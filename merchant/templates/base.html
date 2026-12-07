@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{% block title %}{{ store_name }}{% endblock %}</title>
+<style>
+  body { font-family: system-ui, sans-serif; margin: 0; color: #222; background: #fafaf7; }
+  header { background: #2f4f3a; color: #fff; padding: 12px 24px; display: flex; gap: 24px; align-items: center; flex-wrap: wrap; }
+  header a { color: #fff; text-decoration: none; }
+  header form { flex: 1; display: flex; gap: 6px; min-width: 220px; }
+  header input[type=search] { flex: 1; padding: 6px; }
+  main { max-width: 960px; margin: 0 auto; padding: 16px 24px; }
+  .banner { background: #fff4d6; border-bottom: 1px solid #e8d9a8; padding: 8px 24px; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 16px; }
+  .card { background: #fff; border: 1px solid #ddd; border-radius: 6px; padding: 12px; }
+  .price { font-weight: 600; }
+  table { border-collapse: collapse; width: 100%; background: #fff; }
+  th, td { border-bottom: 1px solid #eee; padding: 8px; text-align: left; }
+  .error { background: #fde8e8; border: 1px solid #f5b5b5; padding: 8px 12px; border-radius: 4px; }
+  .notice { background: #eef5ff; border: 1px solid #c4d8f5; padding: 8px 12px; border-radius: 4px; }
+  label { display: block; margin-top: 8px; }
+  .visually-hidden { position: absolute; left: -9999px; }
+  footer { color: #777; font-size: 13px; text-align: center; padding: 24px; }
+</style>
+</head>
+<body>
+<header>
+  <a href="/"><strong>{{ store_name }}</strong></a>
+  <form action="/search" method="get" role="search">
+    <label for="q" class="visually-hidden">Search products</label>
+    <input id="q" type="search" name="q" value="{{ q or '' }}" placeholder="Search products">
+    <button type="submit">Search</button>
+  </form>
+  <a href="/orders">Your orders</a>
+  <a href="/cart">Cart ({{ cart_count }})</a>
+</header>
+{% if banner %}<div class="banner" role="note">{{ banner }}</div>{% endif %}
+<main>
+{% block content %}{% endblock %}
+</main>
+<footer>&copy; {{ store_name }} &middot; Free shipping on orders over $35 &middot; Everyday essentials, delivered.</footer>
+</body>
+</html>

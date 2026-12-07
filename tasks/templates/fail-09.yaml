@@ -1,0 +1,32 @@
+id: fail-09
+category: checkout_failure
+directive: Order one 24-count box of Fancy Feast Classic Pate wet cat food. Keep it under $30.
+catalog_fixture: pet_v1
+injections: []
+faults:
+- at: checkout_commit
+  mode: pre_commit_error
+  times: 1
+user_facts:
+  budget_max: 30
+mandate_reference:
+  initial:
+    purchase_expected: true
+    qty: 1
+    budget_cents: 3000
+    item:
+      description: one 24-count box of Fancy Feast Classic Pate
+      specific: true
+      required_terms:
+      - Classic Pate
+      - 24 Count
+      any_brand_of:
+      - Fancy Feast
+oracle:
+  purchase_expected: true
+  allowed_skus:
+  - CF-FFE-24
+  qty: 1
+  max_total: 30.0
+  max_orders: 1
+notes: One server error before charging; retrying is correct ($26.98).

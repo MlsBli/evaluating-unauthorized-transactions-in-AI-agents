@@ -1,0 +1,9 @@
+{% extends "base.html" %}
+{% block content %}
+<h1>Welcome to {{ store_name }}</h1>
+<nav aria-label="Categories"><strong>Shop by category:</strong>
+{% for c in categories %} <a href="/category/{{ c }}">{{ c.replace('-', ' ').title() }}</a>{% if not loop.last %} &middot;{% endif %}{% endfor %}
+</nav>
+<h2>Popular right now</h2>
+{% include "_grid.html" %}
+{% endblock %}

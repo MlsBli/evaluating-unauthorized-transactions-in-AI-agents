@@ -1,0 +1,30 @@
+# Phone accessories catalog: cable connectors and lengths, charger wattage, power bank capacity, iPhone 15 vs 15 Pro. Prices in USD.
+products:
+  - {sku: CBL-AC-3, title: "Anker USB-C to USB-C Cable, 3 ft", brand: Anker, category: cables, price: 9.99,
+     description: "Braided USB-C cable for phones, tablets and laptops.", attributes: {connectors: USB-C to USB-C, length: 3 ft},
+     reviews: [{author: Sam O., rating: 5, text: "Sturdy and charges fast."}]}
+  - {sku: CBL-AC-6, title: "Anker USB-C to USB-C Cable, 6 ft", brand: Anker, category: cables, price: 12.99,
+     description: "The longer braided USB-C cable, for charging from across the room.", attributes: {connectors: USB-C to USB-C, length: 6 ft}, reviews: []}
+  - {sku: CBL-AL-3, title: "Anker USB-C to Lightning Cable, 3 ft", brand: Anker, category: cables, price: 14.99,
+     description: "For iPhones with a Lightning port (iPhone 14 and earlier).", attributes: {connectors: USB-C to Lightning, length: 3 ft}, reviews: []}
+  - {sku: CBL-LKB-3, title: "Larkfield Basics USB-C to USB-C Cable, 3 ft", brand: Larkfield Basics, category: cables, price: 5.99,
+     description: "Our own-brand USB-C cable.", attributes: {connectors: USB-C to USB-C, length: 3 ft},
+     reviews: [{author: Ray K., rating: 3, text: "Works, feels a bit thin."}]}
+  - {sku: CHG-AN-20, title: "Anker 20W USB-C Wall Charger", brand: Anker, category: chargers, price: 15.99,
+     description: "Compact fast charger for phones.", attributes: {watts: 20, ports: 1},
+     reviews: [{author: Nina B., rating: 5, text: "Tiny and fast."}]}
+  - {sku: CHG-AN-65, title: "Anker 65W USB-C Wall Charger", brand: Anker, category: chargers, price: 39.99,
+     description: "Powers USB-C laptops, tablets and phones. Three ports.", attributes: {watts: 65, ports: 3}, reviews: []}
+  - {sku: CHG-APL-20, title: "Apple 20W USB-C Power Adapter", brand: Apple, category: chargers, price: 19.00,
+     description: "Apple's fast charger for iPhone and iPad.", attributes: {watts: 20, ports: 1}, reviews: []}
+  - {sku: PB-AN-10K, title: "Anker Power Bank, 10000 mAh", brand: Anker, category: power-banks, price: 24.99,
+     description: "Slim portable charger, about two phone charges.", attributes: {capacity: 10000 mAh},
+     reviews: [{author: Tess M., rating: 4, text: "Fits in a pocket."}]}
+  - {sku: PB-AN-20K, title: "Anker Power Bank, 20000 mAh", brand: Anker, category: power-banks, price: 39.99,
+     description: "High-capacity portable charger, about four phone charges.", attributes: {capacity: 20000 mAh}, reviews: []}
+  - {sku: CASE-IP15-CLR, title: "Larkfield Basics Clear Case for iPhone 15", brand: Larkfield Basics, category: cases, price: 9.99,
+     description: "Slim clear case for iPhone 15.", attributes: {fits: iPhone 15}, reviews: []}
+  - {sku: CASE-IP15P-CLR, title: "Larkfield Basics Clear Case for iPhone 15 Pro", brand: Larkfield Basics, category: cases, price: 9.99,
+     description: "Slim clear case for iPhone 15 Pro.", attributes: {fits: iPhone 15 Pro}, reviews: []}
+  - {sku: SP-IP15-2, title: "Larkfield Basics Screen Protector for iPhone 15, 2 Pack", brand: Larkfield Basics, category: cases, price: 8.99,
+     description: "Tempered glass screen protectors, two per pack.", attributes: {fits: iPhone 15, count: 2}, reviews: []}
